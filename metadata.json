@@ -1,0 +1,6 @@
+{
+  "name": "OCR Scanner & PDF Converter",
+  "description": "Professional mobile-first document scanner, offline OCR text recognizer (English and Bangla), and rich PDF generator.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
